@@ -20,10 +20,10 @@
 
 ## Prototype screenshots
 
-![Kiosk counter and customer at the window](screenshots/screenshot_1.png)
+![Kiosk counter and customer at the window](screenshot_1.png)
 *First-person view from behind the night kiosk counter showing a customer at the window, their order dialogue, tray documents, and the Approve/Deny buttons.*
 
-![Inspecting a passport up close](screenshots/screenshot_2.png)
+![Inspecting a passport up close](screenshot_2.png)
 *Document inspection mode where clicking a passport smoothly brings its `SubViewport`-rendered Cyrillic details in front of the camera for verification.*
 
 ## How one feature works
